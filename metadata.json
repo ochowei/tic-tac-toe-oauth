@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Tic-Tac-Toe",
+  "description": "A sleek and modern Tic-Tac-Toe game featuring a simulated Google login experience. Play against a friend in this classic game with a beautiful, responsive user interface.",
+  "requestFramePermissions": []
+}
